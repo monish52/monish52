@@ -10,7 +10,7 @@
 - ⚡ Built an event-driven AWS pipeline serving **3M+ pages**, and cut API p95 latency from **1200ms to 200ms**
 - 🧠 Built the backend that turns **AI/ML inference output** into coach-facing insights for **3,000+ American football games every weekend**
 - 🤖 Built **AI agent skills in Claude Code** that pull logs from Sumo Logic, analyse errors and open Jira tickets automatically
-- 🌱 Currently learning: **Java / Spring Boot** and building with **LLM agents**
+- 🌱 Currently deep-diving into **.NET**, learning **Java / Spring Boot** and **Python**, and building with **LLM agents**
 - 🎓 **MCA** from **VES Institute of Technology, Mumbai** (CGPA 9.52)
 - 🌐 Portfolio: **[monish-shetty.vercel.app](https://monish-shetty.vercel.app)**
 - 📫 Email: **[monishshettygc@gmail.com](mailto:monishshettygc@gmail.com)**
@@ -47,10 +47,4 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" title="Node.js" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/>
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=monish52&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
