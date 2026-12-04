@@ -11,7 +11,6 @@
 - 🧠 Built the backend that turns **AI/ML inference output** into coach-facing insights for **3,000+ American football games every weekend**
 - 🤖 Built **AI agent skills in Claude Code** that pull logs from Sumo Logic, analyse errors and open Jira tickets automatically
 - 🌱 Currently deep-diving into **.NET**, learning **Java / Spring Boot** and **Python**, and building with **LLM agents**
-- 🎓 **MCA** from **VES Institute of Technology, Mumbai** (CGPA 9.52)
 - 🌐 Portfolio: **[monish-shetty.vercel.app](https://monish-shetty.vercel.app)**
 - 📫 Email: **[monishshettygc@gmail.com](mailto:monishshettygc@gmail.com)**
 - 💼 Open to backend / full-stack roles in **Mumbai, Pune or Bengaluru**, and can join immediately
