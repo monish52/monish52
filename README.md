@@ -5,15 +5,15 @@
 <p align="center">🌐 <a href="https://monish-shetty.vercel.app"><b>monish-shetty.vercel.app</b></a>: case studies, experience and resume</p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=monish52&color=blueviolet&style=flat-square" alt="Profile views" /></p>
 
-- 💻 Backend-focused full-stack engineer with **5 years** building distributed, event-driven systems in **.NET** and **AWS**
-- 🏆 Re-engineered duplicate game detection at **Hudl**: **+32% matches**, about **156,000 tagging hours (~$600K)** saved in one season
-- ⚡ Built an event-driven AWS pipeline serving **3M+ pages**, and cut API p95 latency from **1200ms to 200ms**
-- 🧠 Built the backend that turns **AI/ML inference output** into coach-facing insights for **3,000+ American football games every weekend**
-- 🤖 Built **AI agent skills in Claude Code** that pull logs from Sumo Logic, analyse errors and open Jira tickets automatically
-- 🌱 Currently deep-diving into **.NET**, learning **Java / Spring Boot** and **Python**, and building with **LLM agents**
-- 🌐 Portfolio: **[monish-shetty.vercel.app](https://monish-shetty.vercel.app)**
-- 📫 Email: **[monishshettygc@gmail.com](mailto:monishshettygc@gmail.com)**
-- 💼 Open to backend / full-stack roles in **Mumbai, Pune or Bengaluru**, and can join immediately
+- 💻 Backend-focused full-stack engineer with **5 years** building distributed, event-driven systems in **.NET**, **AWS** and many databases.
+- 🏆 Re-engineered duplicate game detection at **Hudl**: **+32% matches**, about **156,000 tagging hours (~$600K)** saved in one season.
+- ⚡ Built an event-driven AWS pipeline serving **3M+ pages**, and cut API p95 latency from **1200ms to 200ms**.
+- 🧠 Built the backend that turns **AI/ML inference output** into coach-facing insights for **3,000+ American football games every weekend**.
+- 🤖 Built **AI agent skills in Claude Code** that pull logs from Sumo Logic, analyse errors and open Jira tickets automatically.
+- 🌱 Currently deep-diving into **.NET**, learning **Java / Spring Boot** and **Python**, and building with **LLM agents**.
+- 🌐 Portfolio: **[monish-shetty.vercel.app](https://monish-shetty.vercel.app)**.
+- 📫 Email: **[monishshettygc@gmail.com](mailto:monishshettygc@gmail.com)**.
+- 💼 Open to backend / full-stack roles in **Mumbai, Pune or Bengaluru**. Can join immediately.
 
 <br>
 
