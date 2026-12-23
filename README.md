@@ -7,7 +7,7 @@
 
 - 💻 Backend-focused full-stack engineer with **5 years** building distributed, event-driven systems in **.NET**, **AWS** and many databases.
 - 🏆 Re-engineered duplicate game detection at **Hudl**: **+32% matches**, about **156,000 tagging hours (~$600K)** saved in one season.
-- ⚡ Built an event-driven AWS pipeline serving **3M+ pages**, and cut API p95 latency from **1200ms to 200ms**.
+- ⚡ Built an event-driven AWS pipeline serving **3M+ pages**, and cut API p95 latency from **12 seconds to 900ms**.
 - 🧠 Built the backend that turns **AI/ML inference output** into coach-facing insights for **3,000+ American football games every weekend**.
 - 🤖 Built **AI agent skills in Claude Code** that pull logs from Sumo Logic, analyse errors and open Jira tickets automatically.
 - 🌱 Currently deep-diving into **.NET**, learning **Java / Spring Boot** and **Python**, and building with **LLM agents**.
